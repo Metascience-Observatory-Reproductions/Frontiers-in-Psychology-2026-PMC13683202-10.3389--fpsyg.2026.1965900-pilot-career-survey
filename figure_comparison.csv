@@ -1,0 +1,7 @@
+panel,bar,n_file,n_reproduced,published_bar,published_err_lo,published_err_hi,file_mean,file_ci_lo,file_ci_hi,table11_mean,bar_minus_file_mean
+8C,satisfaction FWS,142,142,3.40,3.33,3.49,3.71,3.60,3.83,3.41,-0.31
+8C,satisfaction Active ctrl,136,136,3.28,3.20,3.36,3.39,3.28,3.51,3.28,-0.12
+8C,satisfaction Waitlist,139,139,3.23,3.15,3.31,3.49,3.37,3.62,3.23,-0.27
+8C,field_match FWS,142,142,3.52,3.44,3.60,3.56,3.43,3.69,3.52,-0.04
+8C,field_match Active ctrl,136,136,3.33,3.26,3.42,3.26,3.12,3.40,3.34,+0.07
+8C,field_match Waitlist,139,139,3.28,3.21,3.37,3.23,3.08,3.37,3.29,+0.06
